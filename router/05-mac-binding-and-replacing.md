@@ -6,7 +6,7 @@
 
 ## 規則
 
-- 一個賬號按檔位能綁的臺數：基礎 1 臺、普通 2 臺、專業 3 臺、菁英 4 臺、企業 5 臺、旗艦 6 臺；沒綁滿時新路由器第一次連上就自動繫結。
+- 一個賬號按檔位能綁的臺數：個人 1 臺、家庭 2 臺、企業 3 臺、旗艦 4 臺；沒綁滿時新路由器第一次連上就自動繫結。
 - 反過來沒有限制：同一臺路由器可以被多個賬號先後使用（家庭成員換賬號登入）。
 - 手機、電腦等客戶端不受這個限制，它們按同時線上臺數計。
 
@@ -22,4 +22,4 @@
 "繫結衝突"多數是繫結臺數滿了：在「路由」欄目解綁一臺不用的，或者升級檔位。
 
 ---
-由 [雷騰](https://www.leotun.com/zh-TW?utm_source=github&utm_content=router-05) 團隊整理 · 問題來 [聯絡頁面](https://www.leotun.com/zh-TW/contact?utm_source=github&utm_content=router-05)（群組、郵件、客服都在上面） · 註冊領 30 分鐘免費試用，邀請朋友付費，雙方各得 15 積分（約基礎檔 15 天），長期有效
+由 [雷騰](https://www.leotun.com/zh-TW?utm_source=github&utm_content=router-05) 團隊整理 · 問題來 [聯絡頁面](https://www.leotun.com/zh-TW/contact?utm_source=github&utm_content=router-05)（群組、郵件、客服都在上面） · 註冊領 30 分鐘免費試用，邀請朋友付費，雙方各得 15 積分（約個人檔 15 天），長期有效
